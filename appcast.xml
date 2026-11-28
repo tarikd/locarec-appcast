@@ -3,14 +3,20 @@
     <channel>
         <title>LocaRec</title>
         <item>
-            <title>0.16.0</title>
-            <pubDate>Fri, 27 Nov 2026 22:51:04 +0000</pubDate>
+            <title>0.16.1</title>
+            <pubDate>Sat, 28 Nov 2026 21:00:09 +0000</pubDate>
             <link>https://github.com/tarikd/LocaRec</link>
-            <sparkle:version>77</sparkle:version>
-            <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>0.16.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 0.16.0 (2026-11-27)
+            <description sparkle:format="markdown"><![CDATA[## 0.16.1 (2026-11-28)
+
+#### Changed
+
+- The short title now goes in front of the date instead of after it, as in "Budget review – Meeting 26 Nov 2026 at 15:04", so the topic is the first thing you read in the meeting list and in Finder. The audio file follows the same order. Meetings you already titled in 0.16.0 keep the names they have.
+
+## 0.16.0 (2026-11-27)
 
 #### Added
 
@@ -298,7 +304,7 @@
 - The transcribe dialog would not open.
 - Non-English meetings could break the summary layout, and a model's internal reasoning text could leak into the summary.
 ]]></description>
-            <enclosure url="https://github.com/tarikd/locarec-appcast/releases/download/v0.16.0/LocaRec-0.16.0-041be9d.zip" length="15606968" type="application/octet-stream" sparkle:edSignature="atIKbT/Y2ywRhvWdFH98wdSGwAXDqY2k8fiZjQH6iGzWSUWcY4C1CT/3/7xR94Pvzxx3Z9GEKrm9bGsnK3lbBw=="/>
+            <enclosure url="https://github.com/tarikd/locarec-appcast/releases/download/v0.16.1/LocaRec-0.16.1-196db15.zip" length="15607030" type="application/octet-stream" sparkle:edSignature="yI5P7U9lWvMBxhZLSCC3M3BlGbGlbNPjIp3BaL0DbRUSi5IkcbyNUXPl02DA34M7lehg4wMidkCXE1Txh3OXBA=="/>
         </item>
     </channel>
 </rss>
